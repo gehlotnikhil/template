@@ -13,9 +13,9 @@ node_modules
 /apps/api/node_modules
 /apps/api/dist
 dist
+.turbo 
 dist-ssr
 *.local
-
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
